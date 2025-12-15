@@ -1,0 +1,79 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Virtual Environments
+venv/
+.env/
+.env.*
+
+# =========================
+# FastAPI / Backend
+# =========================
+uploads/
+transcripts/
+exports/
+chroma/
+
+# Uvicorn / FastAPI cache
+*.pid
+*.sock
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite
+
+# =========================
+# Node / Frontend (Vanilla JS)
+# =========================
+node_modules/
+dist/
+.cache/
+
+# =========================
+# OS / Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# VS Code
+.vscode/
+
+# IntelliJ / PyCharm
+.idea/
+*.iml
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Build / Exported Files
+# =========================
+*.pdf
+*.zip
+*.tar.gz
+
+# =========================
+# Secrets
+# =========================
+.env
+*.key
+*.pem
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/

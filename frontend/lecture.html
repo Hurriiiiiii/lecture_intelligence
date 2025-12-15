@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture Detail - Lecture Intelligence</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="lecture-layout">
+        <!-- Left Sidebar - Recent Chats -->
+        <!-- <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>💬 Recent Chats</h2>
+                <button class="btn-icon" onclick="window.location.href='index.html'" title="New Chat">
+                    ➕
+                </button>
+            </div>
+            
+            <div class="sidebar-list" id="recent-lectures">
+                <div class="loading-mini">Loading...</div>
+            </div>
+            
+            <button class="btn btn-secondary btn-full" onclick="window.location.href='history.html'">
+                📚 View All History
+            </button>
+        </aside> -->
+
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>💬 Recent Chats</h2>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="btn-icon" onclick="window.location.href='index.html'" title="New Chat">
+                    ➕
+                </button>
+                <button class="btn-icon" onclick="API.logout()" title="Logout">
+                    🚪
+                </button>
+            </div>
+        </div>
+        
+        <div class="sidebar-list" id="recent-lectures">
+            <div class="loading-mini">Loading...</div>
+        </div>
+    
+    <button class="btn btn-secondary btn-full" onclick="window.location.href='history.html'">
+        📚 View All History
+    </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lecture-main">
+            <!-- Header -->
+            <header class="lecture-header">
+                <div>
+                    <h1>Lecture #<span id="lecture-id"></span></h1>
+                    <p id="lecture-title" class="lecture-subtitle"></p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary btn-sm" id="view-transcript-btn">
+                        📄 View Transcript
+                    </button>
+                    <button class="btn btn-secondary btn-sm" id="download-pdf-btn" style="display:none;">
+                        📥 Download PDF
+                    </button>
+                </div>
+            </header>
+
+            <!-- Chat Container -->
+            <div class="chat-wrapper">
+                <!-- Action Buttons -->
+                <div class="action-bar">
+                    <button class="btn btn-success" id="summarize-btn">
+                        ✨ Generate Summary
+                    </button>
+                </div>
+
+                <!-- Messages -->
+                <div class="chat-messages" id="chat-container">
+                    <div class="empty-state">
+                        <div class="empty-icon">📚</div>
+                        <h3>Ask questions about this lecture</h3>
+                        <p>or click "Generate Summary" to get a detailed overview</p>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <form class="chat-input-wrapper" id="chat-form">
+                    <input 
+                        type="text" 
+                        id="question-input" 
+                        placeholder="Ask a question about this lecture..."
+                        class="input-field"
+                    >
+                    <button type="submit" class="btn btn-primary">
+                        Send
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Transcript Modal -->
+    <div class="modal" id="transcript-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📄 Full Transcript</h2>
+                <button class="btn-close" onclick="closeTranscriptModal()">✕</button>
+            </div>
+            <div class="modal-body" id="transcript-content">
+                Loading...
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/lecture.js"></script>
+</body>
+</html>

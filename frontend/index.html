@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture Intelligence - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with User Profile -->
+        <header class="header">
+            <div class="header-content">
+                <div>
+                    <h1>🎓 Lecture Intelligence</h1>
+                    <p>AI-powered transcription, summarization, and Q&A for your lectures</p>
+                </div>
+                <div class="user-profile">
+                    <span class="user-name" id="user-name">Loading...</span>
+                    <button class="btn btn-secondary btn-sm" onclick="window.location.href='history.html'">
+                        📚 History
+                    </button>
+                    <button class="btn btn-secondary btn-sm" onclick="API.logout()">
+                        🚪 Logout
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Upload Section -->
+        <div class="upload-container">
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab active" data-tab="file">📁 Upload File</button>
+                <button class="tab" data-tab="youtube">📺 YouTube URL</button>
+            </div>
+
+            <!-- File Upload Tab -->
+            <div class="tab-content active" id="file-tab">
+                <div class="upload-zone" id="upload-zone">
+                    <input type="file" id="file-input" accept="audio/*,video/*" hidden>
+                    <label for="file-input" class="upload-label">
+                        <div class="upload-icon">📤</div>
+                        <p class="upload-text">Click to upload or drag and drop</p>
+                        <p class="upload-subtext">MP3, MP4, WAV, M4A (max 500MB)</p>
+                    </label>
+                </div>
+            </div>
+
+            <!-- YouTube Tab -->
+            <div class="tab-content" id="youtube-tab">
+                <form id="youtube-form">
+                    <input 
+                        type="text" 
+                        id="youtube-url" 
+                        placeholder="https://www.youtube.com/watch?v=..."
+                        class="input-field"
+                    >
+                    <button type="submit" class="btn btn-primary">
+                        📺 Fetch Transcript
+                    </button>
+                </form>
+            </div>
+
+            <!-- Loading State -->
+            <div class="loading-state hidden" id="loading-state">
+                <div class="spinner"></div>
+                <p id="status-text">Processing...</p>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🎙️</div>
+                <h3>Auto Transcription</h3>
+                <p>Whisper AI converts audio to text with high accuracy</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📝</div>
+                <h3>Smart Summaries</h3>
+                <p>Get abstract and detailed summaries instantly</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>Q&A Chat</h3>
+                <p>Ask questions and get instant answers</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
