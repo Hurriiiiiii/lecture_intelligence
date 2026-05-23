@@ -521,7 +521,7 @@ This project is licensed under the MIT License - see LICENSE file for details.
 
 ## 👥 Authors
 
-- **Hurraira Shaheer** - *Initial Development* - [[GitHub Profile](https://github.com/Hurriiiiiii)]
+- **Hurraira Shaheer** - *Initial Development* - [[GitHub Profile](https://github.com/Hurraira-Shaheer)]
 
 ---
 
